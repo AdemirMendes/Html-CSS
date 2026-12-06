@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Midias em HTML5</title>
+</head>
+<body>
+        <H1>Imagens Frexíveis em HTML5</H1>
+        <p>Tente abrir este <em>Saite</em> em varios dispositivos diiferentes, ou simplesmente aumente e diminua o tamanho da janela do seu navegador.</p>
+
+        <picture>
+            <source media="(max-width: 750px )" srcset="img/foto-p.png" type="image/png">
+            <source media="(max-width: 1050px)" srcset="img/foto-m.png" type="image/png">
+            <img src="img/foto-g.png" alt="Imagem flexível">
+        </picture>
+
+        <h1>Reproduzindo Áudio - 😜 &#x1F601;</h1>
+        <h2>Vamos aprender a reproduzir áudios em HTML5 &#x1F60E;</h2>
+        <audio preload="metadata" autoplay controls loop>
+            <source src="midia/uWuVictory.mp3" type="audio/mpeg">
+            <source src="midia/guanacast-33.ogg" type="audio/ogg"> 
+            <source src="midia/guanacast-33.wav" type="audio/wav">
+        </audio>
+        <p>Infelizmente seu navegador não consegue reproduzir áudio. <a href="midia/guanacast-33.mp3" download="guanacast-33.mp3" type="audio/mpeg">Clique aqui para baixar o arquivo MP3</a></p>
+</body>
+</html>
